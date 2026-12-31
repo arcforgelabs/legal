@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+legal.zip
+legal.zip.sha256

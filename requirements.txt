@@ -1,0 +1,8 @@
+beautifulsoup4==4.15.0
+charset-normalizer==3.5.3
+markdown-it-py==4.0.0
+mdurl==0.1.2
+pillow==13.0.0
+reportlab==5.2.0
+soupsieve==4.1.6
+typing_extensions==4.16.0
