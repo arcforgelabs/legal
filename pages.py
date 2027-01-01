@@ -73,6 +73,9 @@ def page(route, path):
         label = heading.decode_contents()
         anchor = ' id="emails"' if label.endswith(" {#emails}") else ""
         label = label.removesuffix(" {#emails}")
+        if route == "legal/choices" and label.endswith(" {#privacy-details}"):
+            label = label.removesuffix(" {#privacy-details}")
+            anchor = ' id="privacy-details"'
         subtitle = nodes.pop(0).decode_contents()
         body = []
         while nodes and nodes[0].name not in ("h2", "hr"):

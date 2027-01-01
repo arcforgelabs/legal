@@ -39,7 +39,7 @@ switch works on the website only. The PDF never records the setting.
    filename. Change the matching version label. Review the wording, dates and
    notice requirements. Keep every published edition intact.
 2. Use a title, level-two section labels, level-three headings and paragraphs.
-   Use pipe tables. The blockquote on the choices page defines its switch.
+   Use pipe tables. The website adds the controls to the privacy details section.
    The horizontal rule on the subprocessors page starts the wide table.
 3. Run the rebuild above with `python check.py --update` before the final check.
    Review the rendered pages and PDFs. Keep the existing renderer for older
